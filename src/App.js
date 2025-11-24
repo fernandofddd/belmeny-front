@@ -43,6 +43,7 @@ import { Metas } from './views/Supervisor/Metas';
 import { Estadisticas } from './views/Supervisor/Estadisticas';
 import { EstadisticasGerente } from './views/Supervisor/EstadisticasGerente';
 import { ConsultaTrackingSupervisor } from './views/Supervisor/Tracking/ConsultaTrackingSupervisor';
+import { ConsultaTrackingCH } from './views/Vendedor/Tracking/ConsultaTrackingCH';
 import { MetasSemanales } from './views/Supervisor/MetasSemanales';
 import { Estimaciones } from './views/Supervisor/Estimaciones'
 
@@ -249,6 +250,7 @@ function App() {
               <Route path="/invoices2" element={<ConsultaFacturasCobranzas />}></Route>
               <Route path="/clients" element={<ConsultaCliente />}></Route>
               <Route path="/tracking" element={<ConsultaTracking />}></Route>
+              <Route path="/tracking_ch" element={<ConsultaTrackingCH />}></Route>
               <Route path="/payments" element={<ConsultaCobranzas />}></Route>
               <Route path="/cargo-manifest" element={<ConsultaManifiesto />}></Route>
 

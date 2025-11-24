@@ -21,6 +21,7 @@ export const menuDataVendedor =
       <h5 className='mb-2'>Información General</h5>
       <h6><a href="/clients"><Contact /> Clientes</a></h6>
       <h6 className='my-1'><a href="/tracking"><Truck /> Tracking</a></h6>
+      <h6 className='my-1'><a href="/tracking_ch"><Truck /> Tracking CH</a></h6> {/* TRACKING CH */}
       <h6><a href="/tutorials"><Video /> Tutoriales</a></h6>
       <h6><a href="/price-list2"><FileText /> Lista de Precios</a></h6>
       <h6><a href="/top-list"><FileText /> Consulta TOP 100</a></h6>
@@ -44,6 +45,7 @@ export const menuDataVendedorLubricante =
       <h5 className='mb-2'>Información General</h5>
       <h6><a href="/clients"><Contact /> Clientes</a></h6>
       <h6 className='my-1'><a href="/tracking"><Truck /> Tracking</a></h6>
+      <h6 className='my-1'><a href="/tracking_ch"><Truck /> Tracking CH</a></h6> {/* TRACKING CH */}
       <h6><a href="/tutorials"><Video /> Tutoriales</a></h6>
       <h6><a href="/price-list2"><FileText /> Lista de Precios</a></h6>
       <h6><a href="/top-list"><FileText /> Consulta TOP 100</a></h6>
