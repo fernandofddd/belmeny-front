@@ -127,11 +127,11 @@ export const ConsultaCobranzas = () => {
       if (searchTerm) {
         switch (searchTerm) {
           case 'Fecha':
-            loadPage(urlPage.replace(/.$/, page + `&Usuario=${user.CodVendedor}&fechaInicio=${inicio}&fechaFin=${fin}&whatToSearch=${searchTerm}`))
+            loadPage(urlPage.replace(/.$/, page + `&CodUsuario=${user.CodVendedor}&fechaInicio=${inicio}&fechaFin=${fin}&whatToSearch=${searchTerm}`))
             break;
 
           default:
-            loadPage(urlPage.replace(/.$/, page + `&Usuario=${user.CodVendedor}&Busqueda=${term}&whatToSearch=${searchTerm}`))
+            loadPage(urlPage.replace(/.$/, page + `&CodUsuario=${user.CodVendedor}&Busqueda=${term}&whatToSearch=${searchTerm}`))
             break;
         }
       } else {
@@ -141,11 +141,11 @@ export const ConsultaCobranzas = () => {
       if (searchTerm) {
         switch (searchTerm) {
           case 'Fecha':
-            loadPage(urlPage.replace(/.$/, page + `&Usuario=${user.CodVendedor}&fechaInicio=${inicio}&fechaFin=${fin}&whatToSearch=${searchTerm}`))
+            loadPage(urlPage.replace(/.$/, page + `&CodUsuario=${user.CodVendedor}&fechaInicio=${inicio}&fechaFin=${fin}&whatToSearch=${searchTerm}`))
             break;
 
           default:
-            loadPage(urlPage.replace(/.$/, page + `&Usuario=${user.CodVendedor}&Busqueda=${term}&whatToSearch=${searchTerm}`))
+            loadPage(urlPage.replace(/.$/, page + `&CodUsuario=${user.CodVendedor}&Busqueda=${term}&whatToSearch=${searchTerm}`))
             break;
         }
       } else {
